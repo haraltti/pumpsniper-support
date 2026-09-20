@@ -42,10 +42,16 @@
   .question { font-weight: 600; color: #2c4a0e; margin-top: 16px; }
   .answer { margin-bottom: 12px; }
   footer { margin-top: 48px; text-align: center; color: #999; font-size: 14px; }
+  nav { margin-bottom: 8px; }
+  nav a { color: #3B6D11; text-decoration: none; font-weight: 600; font-size: 14px; }
+  nav a:hover { text-decoration: underline; }
+  footer a { color: #999; text-decoration: none; }
+  footer a:hover { color: #3B6D11; }
 </style>
 </head>
 <body>
 
+<nav><a href="https://haraltti.github.io/">← PumpSniper</a></nav>
 <h1>🎯 PumpSniper</h1>
 <p style="color: #666; margin-top: 0;">Real-time pump.fun token analyzer</p>
 
@@ -60,12 +66,12 @@
 <h2>About PumpSniper</h2>
 <p>
 PumpSniper is a real-time analyzer for pump.fun tokens on the Solana blockchain.
-We help you find the most promising tokens by analyzing their creators' history,
-success rates, and on-chain behavior — all in real-time.
+It helps you spot patterns in token creators' history, success rates, and
+on-chain behavior — all in real-time.
 </p>
 <p>
 PumpSniper is <strong>100% free</strong> and does <strong>not require</strong> a
-crypto wallet connection.
+crypto wallet connection. The app is supported by non-personalized ads.
 </p>
 
 <h2>Frequently Asked Questions</h2>
@@ -77,26 +83,32 @@ crypto wallet connection.
 <div class="answer">A: No. PumpSniper is an analysis tool only. We help you make informed decisions, but actual trading happens on pump.fun or your preferred trading platform.</div>
 
 <div class="question">Q: What does the score mean?</div>
-<div class="answer">A: Each token gets a 0–99 score based on 11 different factors including the creator's win rate, recent success, peak market cap history, token lifetime, and more. Higher scores indicate more experienced creators with proven track records.</div>
+<div class="answer">A: Each token gets a score based on the creator's on-chain history and behavior — including their track record with previous tokens. Higher scores indicate creators with a stronger history.</div>
 
 <div class="question">Q: What do the stars mean?</div>
 <div class="answer">
   A:<br>
-  ⭐⭐⭐ — High score (≥55p), experienced creator with strong history<br>
-  ⭐⭐ — Good score (≥35p), creator has moderate history<br>
-  ⭐ — Some history (≥15p), creator has previous activity<br>
-  🏆 — Winner creator (has graduated tokens to Raydium)<br>
-  ⚠️ — AI bot detected, suspicious trading patterns
+  ⭐⭐⭐ — Strongest signals<br>
+  ⭐⭐ — Moderate signals<br>
+  ⭐ — Some signals<br>
+  🏆 — Creator has graduated tokens before<br>
+  ⚠️ — Automated trading patterns detected
 </div>
 
 <div class="question">Q: Why are some tokens marked with ⚠️?</div>
-<div class="answer">A: That means we detected automated bot trading patterns or spam behavior. These tokens are usually not safe investments and we recommend avoiding them.</div>
+<div class="answer">A: That means we detected automated bot trading patterns or spam behavior on that token. These are usually not organic and we recommend extra caution.</div>
 
-<div class="question">Q: Why is the holder count showing "~1"?</div>
-<div class="answer">A: For very new tokens (less than a few minutes old), holder data may not be indexed yet. The "~" indicates the data is uncertain. It typically becomes accurate within a few minutes.</div>
+<div class="question">Q: What does 💤 mean?</div>
+<div class="answer">A: The token's market cap had barely moved 15 seconds after launch — a sign it may be inactive.</div>
+
+<div class="question">Q: Why is the holder count showing as "1"?</div>
+<div class="answer">A: For very new tokens (seconds old), holder data may not be indexed yet, so the count can briefly show as a placeholder value of 1. It typically updates within moments.</div>
 
 <div class="question">Q: Why don't I receive push notifications?</div>
-<div class="answer">A: Make sure notifications are enabled both in the app's Settings and in your iPhone's Settings → PumpSniper → Notifications. You may need to restart the app after enabling.</div>
+<div class="answer">A: Make sure notifications are enabled both in the app's Settings and in your device's system settings (iOS: Settings → PumpSniper → Notifications; Android: Settings → Apps → PumpSniper → Notifications). You may need to restart the app after enabling.</div>
+
+<div class="question">Q: Why do I see ads?</div>
+<div class="answer">A: PumpSniper shows non-personalized banner and app-open ads via Google AdMob to keep the app free. You can review your ad privacy choices in the app's Settings.</div>
 
 <div class="question">Q: Does PumpSniper work outside Finland/Europe?</div>
 <div class="answer">A: Yes! PumpSniper works worldwide. The app is available in English and Finnish.</div>
@@ -121,6 +133,10 @@ For information about how we handle data, please see our
 </div>
 
 <footer>
+  <a href="https://haraltti.github.io/">PumpSniper</a>
+  ·
+  <a href="https://haraltti.github.io/pumpsniper-privacy">Privacy</a>
+  <br><br>
   © 2026 PumpSniper · Made with 💚 in Finland
 </footer>
 
