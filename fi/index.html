@@ -183,7 +183,7 @@ kryptolompakon yhdistämistä. Sovellus rahoitetaan ei-personoiduilla mainoksill
 <div class="answer">V: Et. PumpSniper on pelkkä analyysityökalu. Se auttaa tekemään perusteltuja päätöksiä, mutta itse kaupankäynti tapahtuu pump.funissa tai haluamallasi kaupankäyntialustalla.</div>
 
 <div class="question">K: Mitä score tarkoittaa?</div>
-<div class="answer">V: Jokainen kolikko saa scoren luojansa lohkoketjuhistorian ja toiminnan perusteella, mukaan lukien luojan aiempien kolikoiden menestys. Korkeampi score tarkoittaa luojaa, jolla on vahvempi historia.</div>
+<div class="answer">V: Score ja tähdet kuvaavat sitä, kuinka vahvalta kolikon alkuvaiheen aktiivisuus näyttää. Ne ovat lähtökohta omalle tutkimukselle, eivät ostosuositus.</div>
 
 <div class="question">K: Mitä tähdet tarkoittavat?</div>
 <div class="answer">
@@ -191,15 +191,26 @@ kryptolompakon yhdistämistä. Sovellus rahoitetaan ei-personoiduilla mainoksill
   ⭐⭐⭐ — Vahvimmat signaalit<br>
   ⭐⭐ — Kohtalaiset signaalit<br>
   ⭐ — Joitakin signaaleja<br>
-  🏆 — Luojalla on aiemmin graduoituneita kolikoita<br>
-  ⚠️ — Automaattista kaupankäyntiä havaittu
+  🏆 — Suodatin: kolikot, joiden luojalla on aiemmin graduoituneita kolikoita<br>
+  ⚠️ — pump.funin AI-botti (Mayhem) tai epäily bottitoiminnasta tai roskakolikosta
 </div>
 
 <div class="question">K: Miksi osa kolikoista on merkitty ⚠️:llä?</div>
-<div class="answer">V: Kolikossa on havaittu automaattisen bottikaupan kuvioita tai roskapostimaista toimintaa. Tällainen toiminta ei yleensä ole aitoa, joten suosittelemme erityistä varovaisuutta.</div>
+<div class="answer">V: Joko kolikko on pump.funin Mayhem-tilassa, jossa pump.funin oma AI-botti tekee satunnaisia kauppoja 24 tunnin ajan, tai siinä epäillään bottitoimintaa tai roskakolikkoa. Tällaisen kolikon kaupankäynti ei välttämättä kerro aidosta kysynnästä, joten suosittelemme erityistä varovaisuutta.</div>
 
 <div class="question">K: Mitä 💤 tarkoittaa?</div>
 <div class="answer">V: Kolikon markkina-arvo oli tuskin liikkunut 15 sekuntia julkaisun jälkeen – merkki siitä, että kolikko voi olla passiivinen.</div>
+
+<div class="question">K: Mitä riskivaroituksia sovellus näyttää?</div>
+<div class="answer">
+  V: Yleiset varoitusmerkit näkyvät suoraan kolikossa:<br>
+  📦 Luoja osti ison osan tarjonnasta<br>
+  🗑️ Massatuotettu kolikkosarja<br>
+  📉 Jyrkkä lasku heti alun nousun jälkeen<br>
+  🔻 Hiipunut nousu<br>
+  ❓ Epäluotettava hintatieto<br>
+  Merkityt kolikot saa piiloon yhdellä kytkimellä sovelluksen asetuksista (Piilota riskikolikot). Suosikit näkyvät aina. Merkin puuttuminen ei tarkoita, että kolikko olisi turvallinen.
+</div>
 
 <div class="question">K: Miksi omistajien määränä näkyy "1"?</div>
 <div class="answer">V: Aivan uusien (sekunteja vanhojen) kolikoiden omistajatietoja ei ole välttämättä vielä indeksoitu, joten määränä voi hetken näkyä paikkamerkkiarvo 1. Se päivittyy yleensä hetkessä.</div>
@@ -217,7 +228,7 @@ kryptolompakon yhdistämistä. Sovellus rahoitetaan ei-personoiduilla mainoksill
 <div class="answer">V: Emme kysy nimeäsi, sähköpostiosoitettasi tai tiliä, emmekä myy tietoja. Jos otat push-ilmoitukset käyttöön, palvelimellemme tallentuu push-token ja käyttötilastoja. Suosikit ja muistiinpanot pysyvät laitteellasi. Lisätietoja on <a href="https://haraltti.github.io/pumpsniper-privacy/fi/">tietosuojaselosteessa</a>.</div>
 
 <div class="question">K: Miten tyhjennän tietoni?</div>
-<div class="answer">V: Voit hallita suosikkejasi ja muistiinpanojasi suoraan sovelluksessa. Kaiken saa nollattua poistamalla sovelluksen ja asentamalla sen uudelleen.</div>
+<div class="answer">V: Voit hallita suosikkejasi ja muistiinpanojasi suoraan sovelluksessa. Kaiken laitteella olevan saa nollattua poistamalla sovelluksen ja asentamalla sen uudelleen. Palvelimellemme tallennetut tiedot (push-token ja käyttötiedot) poistetaan, kun pyydät sitä sähköpostitse osoitteesta <a href="mailto:pumpsniperx@gmail.com">pumpsniperx@gmail.com</a>. Tietojen löytämiseen tarvitsemme push-tokenisi, joten kopioi se ennen sovelluksen poistamista: Asetukset → Tietojen poisto → Kopioi push-tunniste. Katso <a href="https://haraltti.github.io/pumpsniper-privacy/fi/#data-deletion">tietosuojaselosteen kohta 11</a>.</div>
 
 <h2>Tietosuoja</h2>
 <p>
