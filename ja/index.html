@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja" data-default="false" data-alt='{"en":"/pumpsniper-support/","fi":"/pumpsniper-support/fi/","ja":"/pumpsniper-support/ja/"}'>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PumpSniper｜サポート</title>
+<meta name="description" content="Solanaのpump.funトークンをリアルタイムで分析するPumpSniperのサポート：お問い合わせ、よくある質問、プライバシー。">
+<link rel="canonical" href="https://haraltti.github.io/pumpsniper-support/ja/">
+<link rel="alternate" hreflang="en" href="https://haraltti.github.io/pumpsniper-support/">
+<link rel="alternate" hreflang="fi" href="https://haraltti.github.io/pumpsniper-support/fi/">
+<link rel="alternate" hreflang="ja" href="https://haraltti.github.io/pumpsniper-support/ja/">
+<link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/pumpsniper-support/">
+<script src="/assets/apppages/lang.js"></script>
+<style>
+  @import url('/assets/pumpsniper/fonts.css');
+
+  :root {
+    --bg: #0a0a0a;
+    --card: #111111;
+    --border: #222222;
+    --text: #f0f0f0;
+    --sub: #888888;
+    --accent: #4ade80;
+    --accent2: #22c55e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    font-family: 'Space Mono', monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: -0.5px;
+  }
+
+  .logo span { color: var(--sub); font-weight: 400; }
+  .logo a { color: inherit; text-decoration: none; }
+  .logo a:hover { text-decoration: underline; }
+
+  /* Link to the Haraltti Apps front page, right end of the header */
+  .hdr-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .lang { display: flex; gap: 4px; }
+  .lang a { font-family: 'Space Mono', monospace; font-size: 12px; color: var(--sub); text-decoration: none; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; }
+  .lang a:hover { color: var(--text); }
+  .lang a[aria-current] { color: var(--accent); border-color: var(--accent); }
+  .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+  .hub-link:hover { color: var(--text); border-color: var(--border); }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 60px 40px 80px;
+  }
+
+  h1 {
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .subtitle { color: var(--sub); font-size: 15px; margin-bottom: 8px; }
+
+  h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 48px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  p { font-size: 15px; color: #aaa; margin-bottom: 12px; }
+  p strong { color: var(--text); font-weight: 500; }
+  a { color: var(--accent); }
+
+  .contact {
+    background: rgba(74, 222, 128, 0.05);
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin: 16px 0;
+    font-size: 15px;
+    color: #ccc;
+  }
+
+  .contact a {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 17px;
+  }
+
+  .question { font-weight: 500; color: var(--text); font-size: 15px; margin-top: 24px; margin-bottom: 4px; }
+  .answer { font-size: 15px; color: #aaa; margin-bottom: 12px; }
+
+  .disclaimer {
+    background: rgba(255, 193, 7, 0.06);
+    border: 1px solid rgba(255, 193, 7, 0.2);
+    border-left: 4px solid #ffc107;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 48px;
+    font-size: 14px;
+    color: #d9b44a;
+  }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 24px;
+    text-align: center;
+    color: var(--sub);
+    font-size: 12px;
+    font-family: 'Space Mono', monospace;
+    line-height: 2;
+  }
+
+  footer a { color: var(--sub); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  footer .current { color: #444; }
+  footer .sep { margin: 0 10px; color: #555; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="https://haraltti.github.io/pumpsniper/ja/">← PumpSniper</a> <span>/ サポート</span></div>
+  <div class="hdr-right"><nav class="lang" aria-label="言語"><a href="/pumpsniper-support/" hreflang="en" lang="en" data-set-lang="en">EN</a><a href="/pumpsniper-support/fi/" hreflang="fi" lang="fi" data-set-lang="fi">FI</a><a href="/pumpsniper-support/ja/" hreflang="ja" lang="ja" data-set-lang="ja" aria-current="true">JA</a></nav><a class="hub-link" href="/ja/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a></div>
+</header>
+
+<main>
+
+<h1>🎯 PumpSniper</h1>
+<p class="subtitle">pump.funトークンのリアルタイム分析ツール</p>
+
+<h2>お困りですか？</h2>
+
+<div class="contact">
+  📧 お問い合わせ：<a href="mailto:pumpsniperx@gmail.com">pumpsniperx@gmail.com</a>
+  <br><br>
+  通常1〜2営業日以内にお返事します。日本語でも英語でもお問い合わせいただけます。
+</div>
+
+<h2>PumpSniperについて</h2>
+<p>
+PumpSniperは、Solanaブロックチェーン上のpump.funトークンをリアルタイムで分析するアプリです。
+トークン作成者の履歴、成功率、オンチェーンでの動きのパターンを、すべてリアルタイムで見つけやすくします。
+</p>
+<p>
+PumpSniperは<strong>完全無料</strong>で、暗号資産ウォレットの接続は<strong>必要ありません</strong>。
+アプリはパーソナライズされない広告によって運営されています。アプリの表示は英語とフィンランド語です（日本語には未対応）。
+</p>
+
+<h2>よくある質問</h2>
+
+<div class="question">Q：PumpSniperは本当に無料ですか？</div>
+<div class="answer">A：はい！PumpSniperは完全に無料です。サブスクリプションもアプリ内課金もなく、ウォレットの接続も不要です。</div>
+
+<div class="question">Q：アプリでトークンを取引できますか？</div>
+<div class="answer">A：いいえ。PumpSniperは分析ツールです。判断の材料を提供しますが、実際の取引はpump.funやお好みの取引プラットフォームで行います。</div>
+
+<div class="question">Q：スコアとは何ですか？</div>
+<div class="answer">A：各トークンには、作成者のオンチェーンでの履歴と動き（過去のトークンの実績を含む）に基づくスコアが付きます。スコアが高いほど、作成者の実績が強いことを示します。</div>
+
+<div class="question">Q：星はどういう意味ですか？</div>
+<div class="answer">
+  A：<br>
+  ⭐⭐⭐ — 最も強いシグナル<br>
+  ⭐⭐ — 中程度のシグナル<br>
+  ⭐ — いくつかのシグナル<br>
+  🏆 — 作成者が過去にトークンを卒業させている<br>
+  ⚠️ — 自動売買のパターンを検出
+</div>
+
+<div class="question">Q：⚠️が付いているトークンがあるのはなぜですか？</div>
+<div class="answer">A：そのトークンでボットによる自動売買のパターンやスパム的な動きを検出したという意味です。通常は自然な取引ではないため、特に注意することをおすすめします。</div>
+
+<div class="question">Q：💤はどういう意味ですか？</div>
+<div class="answer">A：発行から15秒たっても時価総額がほとんど動かなかったことを示します。動きのないトークンかもしれないというサインです。</div>
+
+<div class="question">Q：ホルダー数が「1」と表示されるのはなぜですか？</div>
+<div class="answer">A：発行から数秒しかたっていないトークンは、ホルダーのデータがまだ集計されていないことがあり、一時的に仮の値として1が表示されます。通常はすぐに更新されます。</div>
+
+<div class="question">Q：プッシュ通知が届かないのはなぜですか？</div>
+<div class="answer">A：アプリの設定と端末のシステム設定の両方で通知がオンになっているか確認してください（iOS：設定 → PumpSniper → 通知、Android：設定 → アプリ → PumpSniper → 通知）。オンにしたあと、アプリの再起動が必要な場合があります。</div>
+
+<div class="question">Q：広告が表示されるのはなぜですか？</div>
+<div class="answer">A：アプリを無料で提供し続けるため、PumpSniperはGoogle AdMobを通じて、パーソナライズされないバナー広告とアプリ起動時の広告を表示しています。広告のプライバシーに関する選択は、アプリの設定で確認できます。</div>
+
+<div class="question">Q：フィンランドやヨーロッパ以外でも使えますか？</div>
+<div class="answer">A：はい！PumpSniperは世界中で使えます。アプリの表示言語は英語とフィンランド語です。</div>
+
+<div class="question">Q：データは安全ですか？</div>
+<div class="answer">A：名前、メールアドレス、アカウントを求めることはなく、データを販売することもありません。プッシュ通知をオンにすると、プッシュトークンと基本的な利用データが私たちのサーバーに保存されます。お気に入りとメモは端末の中だけに保存されます。詳しくは<a href="https://haraltti.github.io/pumpsniper-privacy/ja/">プライバシーポリシー</a>をご覧ください。</div>
+
+<div class="question">Q：データを消去するには？</div>
+<div class="answer">A：お気に入りとメモはアプリの中で直接管理できます。すべてをリセットするには、アプリを削除して再インストールしてください。</div>
+
+<h2>プライバシー</h2>
+<p>
+データの取り扱いについては
+<a href="https://haraltti.github.io/pumpsniper-privacy/ja/">プライバシーポリシー</a>をご覧ください。
+</p>
+
+<div class="disclaimer">
+  <strong>⚠️ 免責事項：</strong>PumpSniperは分析ツールであり、投資助言ではありません。
+  暗号資産の取引には大きなリスクがあり、損失を被る可能性があります。過去の実績は将来の結果を保証しません。
+  必ずご自身で調べ、失っても困らない金額以上は決して投資しないでください。
+</div>
+
+</main>
+
+<footer>
+  <div>
+    <a href="https://haraltti.github.io/pumpsniper/ja/">PumpSniper</a><span class="sep">·</span><span class="current" aria-current="page">サポート</span><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-privacy/ja/">プライバシー</a><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a>
+  </div>
+  <div>© 2026 PumpSniper · Made with 💚 in Finland（フィンランド製）</div>
+</footer>
+
+</body>
+</html>
