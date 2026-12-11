@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fi" data-lang="fi" data-default="false" data-alt='{"en":"/pumpsniper-support/","fi":"/pumpsniper-support/fi/"}'>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PumpSniper — Tuki</title>
+<meta name="description" content="Apua PumpSniperiin, pump.fun-kolikoiden reaaliaikaiseen analysoijaan Solanassa: yhteystiedot, usein kysyttyä ja tietosuoja.">
+<link rel="canonical" href="https://haraltti.github.io/pumpsniper-support/fi/">
+<link rel="alternate" hreflang="en" href="https://haraltti.github.io/pumpsniper-support/">
+<link rel="alternate" hreflang="fi" href="https://haraltti.github.io/pumpsniper-support/fi/">
+<link rel="alternate" hreflang="x-default" href="https://haraltti.github.io/pumpsniper-support/">
+<script src="/assets/apppages/lang.js"></script>
+<style>
+  @import url('/assets/pumpsniper/fonts.css');
+
+  :root {
+    --bg: #0a0a0a;
+    --card: #111111;
+    --border: #222222;
+    --text: #f0f0f0;
+    --sub: #888888;
+    --accent: #4ade80;
+    --accent2: #22c55e;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    font-family: 'Space Mono', monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: -0.5px;
+  }
+
+  .logo span { color: var(--sub); font-weight: 400; }
+  .logo a { color: inherit; text-decoration: none; }
+  .logo a:hover { text-decoration: underline; }
+
+  /* Link to the Haraltti Apps front page, right end of the header */
+  .hdr-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .lang { display: flex; gap: 4px; }
+  .lang a { font-family: 'Space Mono', monospace; font-size: 12px; color: var(--sub); text-decoration: none; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; }
+  .lang a:hover { color: var(--text); }
+  .lang a[aria-current] { color: var(--accent); border-color: var(--accent); }
+  .hub-link { display: inline-flex; align-items: center; gap: 7px; font-family: 'Space Mono', monospace; font-size: 12px; white-space: nowrap; color: var(--sub); text-decoration: none; padding: 6px 10px; border: 1px solid transparent; border-radius: 8px; }
+  .hub-link:hover { color: var(--text); border-color: var(--border); }
+
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 60px 40px 80px;
+  }
+
+  h1 {
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+
+  .subtitle { color: var(--sub); font-size: 15px; margin-bottom: 8px; }
+
+  h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 48px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  p { font-size: 15px; color: #aaa; margin-bottom: 12px; }
+  p strong { color: var(--text); font-weight: 500; }
+  a { color: var(--accent); }
+
+  .contact {
+    background: rgba(74, 222, 128, 0.05);
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin: 16px 0;
+    font-size: 15px;
+    color: #ccc;
+  }
+
+  .contact a {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 17px;
+  }
+
+  .question { font-weight: 500; color: var(--text); font-size: 15px; margin-top: 24px; margin-bottom: 4px; }
+  .answer { font-size: 15px; color: #aaa; margin-bottom: 12px; }
+
+  .disclaimer {
+    background: rgba(255, 193, 7, 0.06);
+    border: 1px solid rgba(255, 193, 7, 0.2);
+    border-left: 4px solid #ffc107;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 48px;
+    font-size: 14px;
+    color: #d9b44a;
+  }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 24px;
+    text-align: center;
+    color: var(--sub);
+    font-size: 12px;
+    font-family: 'Space Mono', monospace;
+    line-height: 2;
+  }
+
+  footer a { color: var(--sub); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  footer .current { color: #444; }
+  footer .sep { margin: 0 10px; color: #555; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="https://haraltti.github.io/pumpsniper/fi/">← PumpSniper</a> <span>/ tuki</span></div>
+  <div class="hdr-right"><nav class="lang" aria-label="Kieli"><a href="/pumpsniper-support/" hreflang="en" lang="en" data-set-lang="en">EN</a><a href="/pumpsniper-support/fi/" hreflang="fi" lang="fi" data-set-lang="fi" aria-current="true">FI</a></nav><a class="hub-link" href="/fi/"><svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="6" height="6" rx="1.5"/><rect x="9" y="1" width="6" height="6" rx="1.5"/><rect x="1" y="9" width="6" height="6" rx="1.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/></svg>Haraltti Apps</a></div>
+</header>
+
+<main>
+
+<h1>🎯 PumpSniper</h1>
+<p class="subtitle">pump.fun-kolikoiden reaaliaikainen analysoija</p>
+
+<h2>Tarvitsetko apua?</h2>
+
+<div class="contact">
+  📧 Ota yhteyttä: <a href="mailto:pumpsniperx@gmail.com">pumpsniperx@gmail.com</a>
+  <br><br>
+  Vastaamme yleensä 1–2 arkipäivän kuluessa.
+</div>
+
+<h2>Tietoa PumpSniperista</h2>
+<p>
+PumpSniper analysoi pump.fun-kolikoita Solana-lohkoketjussa reaaliajassa.
+Se auttaa huomaamaan kuvioita kolikoiden luojien historiassa, onnistumisissa ja
+lohkoketjussa näkyvässä toiminnassa – kaikki reaaliajassa.
+</p>
+<p>
+PumpSniper on <strong>täysin ilmainen</strong>, eikä se <strong>tarvitse</strong>
+kryptolompakon yhdistämistä. Sovellus rahoitetaan ei-personoiduilla mainoksilla.
+</p>
+
+<h2>Usein kysyttyä</h2>
+
+<div class="question">K: Onko PumpSniper oikeasti ilmainen?</div>
+<div class="answer">V: On! PumpSniper on täysin ilmainen. Ei tilauksia, ei sovelluksen sisäisiä ostoja eikä lompakon yhdistämistä.</div>
+
+<div class="question">K: Voinko käydä kauppaa kolikoilla sovelluksen kautta?</div>
+<div class="answer">V: Et. PumpSniper on pelkkä analyysityökalu. Se auttaa tekemään perusteltuja päätöksiä, mutta itse kaupankäynti tapahtuu pump.funissa tai haluamallasi kaupankäyntialustalla.</div>
+
+<div class="question">K: Mitä score tarkoittaa?</div>
+<div class="answer">V: Jokainen kolikko saa scoren luojansa lohkoketjuhistorian ja toiminnan perusteella, mukaan lukien luojan aiempien kolikoiden menestys. Korkeampi score tarkoittaa luojaa, jolla on vahvempi historia.</div>
+
+<div class="question">K: Mitä tähdet tarkoittavat?</div>
+<div class="answer">
+  V:<br>
+  ⭐⭐⭐ — Vahvimmat signaalit<br>
+  ⭐⭐ — Kohtalaiset signaalit<br>
+  ⭐ — Joitakin signaaleja<br>
+  🏆 — Luojalla on aiemmin graduoituneita kolikoita<br>
+  ⚠️ — Automaattista kaupankäyntiä havaittu
+</div>
+
+<div class="question">K: Miksi osa kolikoista on merkitty ⚠️:llä?</div>
+<div class="answer">V: Kolikossa on havaittu automaattisen bottikaupan kuvioita tai roskapostimaista toimintaa. Tällainen toiminta ei yleensä ole aitoa, joten suosittelemme erityistä varovaisuutta.</div>
+
+<div class="question">K: Mitä 💤 tarkoittaa?</div>
+<div class="answer">V: Kolikon markkina-arvo oli tuskin liikkunut 15 sekuntia julkaisun jälkeen – merkki siitä, että kolikko voi olla passiivinen.</div>
+
+<div class="question">K: Miksi omistajien määränä näkyy "1"?</div>
+<div class="answer">V: Aivan uusien (sekunteja vanhojen) kolikoiden omistajatietoja ei ole välttämättä vielä indeksoitu, joten määränä voi hetken näkyä paikkamerkkiarvo 1. Se päivittyy yleensä hetkessä.</div>
+
+<div class="question">K: Miksi en saa push-ilmoituksia?</div>
+<div class="answer">V: Varmista, että ilmoitukset ovat päällä sekä sovelluksen asetuksissa että laitteen järjestelmäasetuksissa (iOS: Asetukset → PumpSniper → Ilmoitukset; Android: Asetukset → Sovellukset → PumpSniper → Ilmoitukset). Sovellus voi olla tarpeen käynnistää uudelleen, kun ilmoitukset on otettu käyttöön.</div>
+
+<div class="question">K: Miksi näen mainoksia?</div>
+<div class="answer">V: PumpSniper näyttää Google AdMobin kautta ei-personoituja bannerimainoksia ja avausmainoksia, jotta sovellus voi pysyä ilmaisena. Voit tarkistaa mainosten tietosuojavalintasi sovelluksen asetuksista.</div>
+
+<div class="question">K: Toimiiko PumpSniper Suomen ja Euroopan ulkopuolella?</div>
+<div class="answer">V: Toimii! PumpSniper toimii kaikkialla maailmassa. Sovellus on saatavilla suomeksi ja englanniksi.</div>
+
+<div class="question">K: Ovatko tietoni turvassa?</div>
+<div class="answer">V: PumpSniper ei kerää henkilötietoja. Emme seuraa sinua, emme myy tietoja emmekä vaadi tilin luomista. Suosikkisi ja muistiinpanosi tallentuvat vain laitteellesi.</div>
+
+<div class="question">K: Miten tyhjennän tietoni?</div>
+<div class="answer">V: Voit hallita suosikkejasi ja muistiinpanojasi suoraan sovelluksessa. Kaiken saa nollattua poistamalla sovelluksen ja asentamalla sen uudelleen.</div>
+
+<h2>Tietosuoja</h2>
+<p>
+Tietoja käsittelystämme on
+<a href="https://haraltti.github.io/pumpsniper-privacy/fi/">tietosuojaselosteessa</a>.
+</p>
+
+<div class="disclaimer">
+  <strong>⚠️ Vastuuvapauslauseke:</strong> PumpSniper on analyysityökalu, ei sijoitusneuvontaa.
+  Kryptovaluutoilla käytävään kauppaan liittyy merkittävä riski, ja voit menettää rahaa. Aiempi
+  menestys ei takaa tulevaa. Tee aina oma tutkimuksesi, äläkä koskaan sijoita enempää kuin sinulla
+  on varaa menettää.
+</div>
+
+</main>
+
+<footer>
+  <div>
+    <a href="https://haraltti.github.io/pumpsniper/fi/">PumpSniper</a><span class="sep">·</span><span class="current" aria-current="page">Tuki</span><span class="sep">·</span><a href="https://haraltti.github.io/pumpsniper-privacy/fi/">Tietosuoja</a><span class="sep">·</span><a href="https://x.com/PumpSniperApp">X</a>
+  </div>
+  <div>© 2026 PumpSniper · Tehty 💚 Suomessa</div>
+</footer>
+
+</body>
+</html>
